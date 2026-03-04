@@ -1,0 +1,27 @@
+{
+  "account_id": "bens-electric",
+  "company_name": null,
+  "business_hours": {
+    "days": [],
+    "start": null,
+    "end": null,
+    "timezone": "America/Chicago"
+  },
+  "office_address": null,
+  "services_supported": [],
+  "emergency_definition": [],
+  "emergency_routing_rules": {},
+  "non_emergency_routing_rules": {},
+  "call_transfer_rules": {},
+  "integration_constraints": [],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "company_name_missing",
+    "business_hours_incomplete",
+    "emergency_definition_missing"
+  ],
+  "notes": "Updated from onboarding transcript",
+  "version": "v2",
+  "updated_at": "2026-03-04T18:51:22.524Z"
+}

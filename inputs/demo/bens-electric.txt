@@ -1,0 +1,11 @@
+Hi, this is Ben from Ben's Electric.
+
+We operate Monday to Friday, 8am - 5pm Central Time.
+
+If a customer calls about a fire alarm or sprinkler issue,
+that is considered an emergency.
+
+If it's after hours and an emergency,
+attempt live transfer to the on-call technician.
+
+We never create sprinkler jobs in ServiceTrade.

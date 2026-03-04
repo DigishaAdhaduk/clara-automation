@@ -1,0 +1,7 @@
+During onboarding, Mike confirmed timezone is Central Time.
+
+Emergency calls must collect name, phone number, and service address before transfer.
+
+After hours non-emergency calls should just collect info and confirm callback next business day.
+
+They do not want any sprinkler-related jobs created in ServiceTrade.

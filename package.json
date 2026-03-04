@@ -1,0 +1,11 @@
+{
+  "name": "clara-automation",
+  "version": "1.0.0",
+  "description": "Zero-cost automation pipeline for Clara onboarding simulation",
+  "main": "run.js",
+  "scripts": {
+    "start": "node run.js"
+  },
+  "author": "",
+  "license": "MIT"
+}

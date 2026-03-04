@@ -1,0 +1,7 @@
+Onboarding confirmed business hours are 7am - 4pm Eastern Time.
+
+Emergency calls should gather name, phone, address, and a brief description before attempting transfer.
+
+If transfer fails, apologize and confirm someone will call shortly.
+
+After hours non-emergency calls should not attempt transfer.
